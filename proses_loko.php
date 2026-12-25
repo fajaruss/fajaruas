@@ -30,11 +30,17 @@ if ($error !== UPLOAD_ERR_NO_FILE) {
 $stmt = mysqli_prepare($koneksi, "INSERT INTO lokomotif (id_loko, depo_loko, penggerak, th_dinas, perawatan, status, keterangan, gambar)
 VALUES (?, ?, ?, ?, ?, ?, ?, ?)");
 
+if (!$stmt) {
+    die("Gagal menyiapkan query: " . mysqli_error($koneksi));
+}
+
 mysqli_stmt_bind_param($stmt, "sssissss", $_POST['id_loko'], $_POST['depo_loko'], $_POST['penggerak'],
     $_POST['th_dinas'], $_POST['perawatan'], $_POST['status'], $_POST['keterangan'], $gambar);
 
-mysqli_stmt_execute($stmt);
+if (!mysqli_stmt_execute($stmt)) {
+    die("Gagal menyimpan data lokomotif: " . mysqli_stmt_error($stmt));
+}
 
-header("Location: tampildataloko.php");
+header("Location: alldata.php?success=lokomotif");
 exit();
 ?>

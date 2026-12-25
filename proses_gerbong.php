@@ -30,11 +30,17 @@ if ($error !== UPLOAD_ERR_NO_FILE) {
 $stmt = mysqli_prepare($koneksi, "INSERT INTO gerbong (id_gerbong, depo_gerbong, jenis, muatan, th_dinas, perawatan, status, keterangan, gambar)
 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)");
 
+if (!$stmt) {
+    die("Gagal menyiapkan query: " . mysqli_error($koneksi));
+}
+
 mysqli_stmt_bind_param($stmt, "sssiissss",
     $_POST['id_gerbong'], $_POST['depo_gerbong'], $_POST['jenis'], $_POST['muatan'],
     $_POST['th_dinas'], $_POST['perawatan'], $_POST['status'], $_POST['keterangan'], $gambar);
 
-mysqli_stmt_execute($stmt);
+if (!mysqli_stmt_execute($stmt)) {
+    die("Gagal menyimpan data gerbong: " . mysqli_stmt_error($stmt));
+}
 
-header("Location: tampildatagerbong.php");
+header("Location: alldata.php?success=gerbong");
 exit();

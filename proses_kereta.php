@@ -1,7 +1,7 @@
 <?php 
 include 'koneksi.php';
 
-if (isset($post['submit'])) {
+if (!isset($_POST['submit'])) {
     header("Location: tambahdatakereta.php");
     exit ();
 }
@@ -35,6 +35,6 @@ mysqli_stmt_bind_param($stmt, "sssssissss", $_POST['id_kereta'], $_POST['keteran
 
 mysqli_stmt_execute($stmt);
 
-header("Location: tampildatakereta.php");
+header("Location: alldata.php?success=kereta");
 exit();
 ?>

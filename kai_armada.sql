@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Dec 23, 2026 at 05:39 PM
+-- Generation Time: Dec 25, 2026 at 09:20 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -34,7 +34,7 @@ CREATE TABLE `gerbong` (
   `muatan` int(11) NOT NULL,
   `th_dinas` year(4) NOT NULL,
   `perawatan` date NOT NULL,
-  `status` varchar(20) NOT NULL,
+  `status` varchar(30) NOT NULL,
   `keterangan` text DEFAULT NULL,
   `gambar` varchar(255) DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
@@ -60,7 +60,7 @@ CREATE TABLE `kereta` (
   `th_dinas` year(4) NOT NULL,
   `kapasitas` int(11) NOT NULL,
   `perawatan` date NOT NULL,
-  `status` varchar(20) NOT NULL,
+  `status` varchar(30) NOT NULL,
   `keterangan` text DEFAULT NULL,
   `gambar` varchar(255) DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
@@ -70,7 +70,11 @@ CREATE TABLE `kereta` (
 --
 
 INSERT INTO `kereta` (`id_kereta`, `depo_kereta`, `penggerak`, `jenis`, `th_dinas`, `kapasitas`, `perawatan`, `status`, `keterangan`, `gambar`) VALUES
-('K1 0 18 01', 'JAKK ', 'Tidak Berpenggerak', 'Eksekutif Stainless ', '2018', 50, '2027-01-20', 'Aktif', 'fvsdvdvdfvdvfdxv', NULL);
+('K1 0 09 01', 'CN (Cirebon)', 'Tidak Berpenggerak', 'Eksekutif Mild Steel', '2009', 100, '2026-12-28', 'Aktif', 'VNDSBVIJDSNVIJDNVJDSVNSVNDSJVNDSIJVN DS', NULL),
+('K1 0 16 01', 'SLO (Solo Balapan)', 'Tidak Berpenggerak', 'Eksekutif Mild Steel', '2016', 50, '2026-12-31', 'Aktif', '', NULL),
+('K1 0 18 01', 'JAKK ', 'Tidak Berpenggerak', 'Eksekutif Stainless ', '2018', 50, '2027-01-20', 'Aktif', 'fvsdvdvdfvdvfdxv', NULL),
+('K1 0 26 01', 'CPN (Cipinang)', 'Tidak Berpenggerak', 'Eksekutif Stainless Steel New Generation', '2026', 50, '2026-07-23', 'Aktif', 'K1 NG PERTAMA PADA TAHUN 2O26', '6b2e1cd13a36b.jpg'),
+('K3 0 25 22', 'BD (Bandung)', 'Tidak Berpenggerak', 'Ekonomi Stainless Steel New Generation', '2025', 72, '2026-12-31', 'Aktif', '', NULL);
 
 -- --------------------------------------------------------
 
@@ -84,10 +88,17 @@ CREATE TABLE `lokomotif` (
   `penggerak` varchar(20) NOT NULL,
   `th_dinas` year(4) NOT NULL,
   `perawatan` date NOT NULL,
-  `status` varchar(20) NOT NULL,
+  `status` varchar(30) NOT NULL,
   `gambar` varchar(255) DEFAULT NULL,
   `keterangan` text DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `lokomotif`
+--
+
+INSERT INTO `lokomotif` (`id_loko`, `depo_loko`, `penggerak`, `th_dinas`, `perawatan`, `status`, `gambar`, `keterangan`) VALUES
+('CC 205 25 12', 'KPT (Kertapati)', 'Diesel Electric', '2025', '2026-12-22', 'Aktif', NULL, 'CC 205 ANGKATAN 2025');
 
 --
 -- Indexes for dumped tables

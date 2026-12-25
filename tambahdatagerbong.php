@@ -6,6 +6,7 @@
     <title>Tambah Data Gerbong</title>
 </head>
 <body>
+    <!-- FORMNYAAA -->
     <h1>Tambah Data Gerbong</h1>
     <form action="proses_gerbong.php" method="post" enctype="multipart/form-data">
         <label for="id_gerbong">Nomor Gerbong</label>

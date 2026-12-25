@@ -1,4 +1,7 @@
-First code 23/12/2026 {
+Cara pemasangan file:
+- 
+
+First code 23/12/2026 Ver 1.1 {
 
 file:
 - tambahdataloko.php
@@ -18,5 +21,38 @@ Kendala:
 - Pada saat menghubungkan form yang terintegrasi dengan database sempat error karena salah tipe data yang harusnya string malah int
 - value keterangan double pada saat di mysqli_prepare
 - Nilai yang disimpan pada database ternyata bukan option text melainkan value sehingga harus merombak database dan juga nama value pada form
+- Gambar semua kategori tidak dapat tersimpan
+}
 
+Changelog 25/12/2026 Ver 2.1 {
+file:
++alldata.php
+script.js
++det_gerbong.php
++det_kereta.php
++det_loko.php
++del_loko.php
++del_gerbong.php
++del_kereta.php
++gambar
+
+Kemajuan: 
+- Sudah mengintegrasikan database ke alldata.php untuk CRD (Create, Read, Delete), dan menambahkan fitur detail agar foto dan informasi keterangan pada tiap kategori jelas.
+- Membuat fitur search menggunakan java script (menggunakan bantuan AI karena masih belum terlalu paham) ketika user mencari data, data langsung ketemu di alldata.php.
+- Membuat fitur CRD (U nya belum karena nanti ajalah).
+- Fixed (Gambar semua kategori tidak dapat tersimpan). Sekarang sudah tersimpan karena sebelumnya lupa menambahkan folder gambar.
+ 
+Kendala:
+- Fitur delete tidak berhasil karena seharusnya kodenya berada di del_loko.php tetapi variabelnya malah kereta FIXEDDD
+- script.js mencari parameter yang berbeda dengan yang dikirim PHP, sehingga notifikasi tidak muncul (fixed)
+- Nama file tujuan redirect salah di proses_kereta.php (fixed)
+- Tanda ! pada pengecekan submit terhapus, sehingga kembali ke form dan data tidak tersimpan (fixed)
+- Titik koma salah posisi pada die() di det_kereta.php, menyebabkan parse error (fixed)
+- Tampilan tombol aksi tidak berubah karena style.css belum dihubungkan (desain ditunda)
+
+Pengerjaan selanjutnya:
+- Membuat fitur update data (atau edit data).
+- Mendesain dan merapikan website sesuai dengan UI/UX pengguna
+- Menjadikan alldata.php => index.php agar saat web dibuka dapat langsung menuju landing page dan dapat langsung membuka data.
+- Menambahkan navbar
 }
