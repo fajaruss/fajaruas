@@ -14,28 +14,29 @@ function tampilTabel($koneksi, $judul, $tabel, $id, $kolom, $file) {
     foreach ($kolom as $label) {
         echo "<th>$label</th>";
     }
-    echo "<th>Perawatan Berikutnya</th><th>Aksi</th></tr>";
+    echo "<th>Perawatan Berikutnya</th><th>Status</th><th>Aksi</th></tr>";
 
     if (mysqli_num_rows($hasil) == 0) {
-        $lebar = count($kolom) + 3;
+        $lebar = count($kolom) + 4;
         echo "<tr><td colspan='$lebar'>No Train Data</td></tr>";
     }
 
     // isi data
-    // biar datanya after diinputin kolomnya langsung nambah
     $no = 1;
     while ($row = mysqli_fetch_assoc($hasil)) {
         echo "<tr><td>" . $no++ . "</td>";
+
         foreach ($kolom as $nama => $label) {
-            echo "<td>" . htmlspecialchars($row[$nama]) . "</td>";
+            echo "<td>" . htmlspecialchars($row[$nama] ?? '') . "</td>";
         }
+
         // otomatis muncul setelah setahun dari perawatan besar
         $berikutnya = date('d-m-Y', strtotime($row['perawatan'] . ' +1 year'));
-        //id dari setiap pernomoran 
         $link = urlencode($row[$id]);
         $nilai = htmlspecialchars($row[$id], ENT_QUOTES);
 
         echo "<td>$berikutnya</td>";
+        echo "<td>" . htmlspecialchars($row['status'] ?? '') . "</td>";
         echo "<td class='aksi'>
                 <a href='det_$file.php?id=$link'>Detail</a>
                 <a href='edit_$file.php?id=$link'>Edit</a>
@@ -65,17 +66,17 @@ function tampilTabel($koneksi, $judul, $tabel, $id, $kolom, $file) {
     <?php
     tampilTabel($koneksi, "Lokomotif", "lokomotif", "id_loko", [
         "id_loko" => "Nomor Lokomotif", "depo_loko" => "Depo", "penggerak" => "Tipe Penggerak",
-        "th_dinas" => "Tahun Dinas", "status" => "Status"
+        "th_dinas" => "Tahun Dinas", "perawatan" => "Terakhir Perawatan"
     ], "loko");
 
     tampilTabel($koneksi, "Kereta", "kereta", "id_kereta", [
         "id_kereta" => "Nomor Kereta", "depo_kereta" => "Depo", "penggerak" => " Tipe Penggerak", "jenis" => "Tipe",
-        "kapasitas" => "Kapasitas PNP", "status" => "Status"
+        "kapasitas" => "Kapasitas PNP", "perawatan" => "Terakhir Perawatan"
     ], "kereta");
 
     tampilTabel($koneksi, "Gerbong", "gerbong", "id_gerbong", [
         "id_gerbong" => "Nomor Gerbong", "depo_gerbong" => "Depo", "jenis" => "Tipe",
-        "muatan" => "Muatan (ton)", "status" => "Status"
+        "muatan" => "Muatan (ton)", "perawatan" => "Terakhir Perawatan"
     ], "gerbong");
     ?>
 </body>

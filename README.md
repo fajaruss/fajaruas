@@ -56,3 +56,21 @@ Pengerjaan selanjutnya:
 - Menjadikan alldata.php => index.php agar saat web dibuka dapat langsung menuju landing page dan dapat langsung membuka data.
 - Menambahkan navbar
 }
+
+Changelog 25/12/2026 Ver 2.2 {
+file
++edit_loko.php
++edit_kereta.php
++edit_gerbong.php
+
+kemajuan: Sudah dapat mengaplikasikan seluruhnya fitur CRUD
+kendala:
+- Pada daleman html yang form, seharusnya ditambahkan $data dan beberapa variabel, tetapi malah copy paste form yang ada di tambahdata.
+- Beberapa kode salah logika dan membutuhkan bantuan AI pada edit karena isi dari isian edit harus sesuai dengan yang ada pada database.
+
+pengerjaan selanjutnya: 
+- Mendesain dan merapikan website sesuai dengan UI/UX pengguna
+- Menjadikan alldata.php => index.php agar saat web dibuka dapat langsung menuju landing page dan dapat langsung membuka data.
+- Menambahkan navbar
+}
+
