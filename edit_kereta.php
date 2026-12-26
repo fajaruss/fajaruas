@@ -91,10 +91,12 @@ function pilihan($daftar, $terpilih) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edit Data Kereta</title>
+    <link rel="stylesheet" href="styletambah.css?v=2">
 </head>
-<body>
+<body class="form-page">
+    <img class="logo" src="images/logoperusahaan.png" alt="Logo SIARKA">
     <h1>Edit Data Kereta</h1>
-    <a href="alldata.php">Kembali</a>
+    <a href="alldata.php">⬅ Kembali</a>
     <form method="post" enctype="multipart/form-data">
         <label for="keterangan">Keterangan</label>
         <textarea name="keterangan" id="keterangan" rows="4" cols="40" maxlength="500"><?= htmlspecialchars($data['keterangan'] ?? '', ENT_QUOTES, 'UTF-8') ?></textarea>
@@ -104,9 +106,10 @@ function pilihan($daftar, $terpilih) {
         <select name="depo_kereta" id="depo_kereta" required>
             <?php pilihan([
                 "JAKK (Jakarta Kota)", "CPN (Cipinang)", "BD (Bandung)", "CN (Cirebon)",
-                "SMC (Semarang Poncol)", "PWT (Purwokerto)", "YK (Yogyakarta)",
+                "SMC (Semarang Poncol)", "PWT (Purwokerto)", "KTA (Kutoarjo)", "YK (Yogyakarta)",
                 "SLO (Solo Balapan)", "MN (Madiun)", "BL (Blitar)",
-                "SBI (Surabaya Pasarturi)", "ML (Malang)", "JR (Jember)",
+                "SDT (Sidotopo)", "SBI (Surabaya Pasarturi)", "ML (Malang)",
+                "JR (Jember)", "KTG (Ketapang)",
                 "MDN (Medan)", "PD (Padang)", "KPT (Kertapati)", "TNK (Tanjungkarang)"
             ], $data['depo_kereta']); ?>
         </select>

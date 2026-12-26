@@ -74,3 +74,25 @@ pengerjaan selanjutnya:
 - Menambahkan navbar
 }
 
+changelog 26/12/2026 ver 3.1 {
+file:
++images
++videos
++index.html
++style.css
++styletambah.css
++styledet.css
+
+Kemajuan:
+- Membuat landing page index.html
+- Menambahkan logo dan navbar yang tetap berada di atas saat halaman digulir
+- Sudah mendesain halaman web alldata.php, tambahdatakategori, det_kategori, edit_kategori, index.html.
+- Database dan sistem sudah terintegrasi dan siap digunakan.
+- Merancang ulang alldata.php dengan foto latar tiap bagian dan penanda merah untuk perawatan yang terlambat.
+Kendala:
+- Kurangnya materi mengahruskan menggunakan AI pada saat mendesain.
+- Banyaknya kode css mengharuskan membuat 3 file css berbeda.
+- Halaman depan memiliki pinggiran putih karena margin bawaan browser
+- Logo tampil terlalu besar, dan CSS ukurannya tidak berpengaruh karena <img> belum diberi class
+}
+

@@ -62,6 +62,7 @@ function pilihan($daftar, $terpilih) {
         echo "<option value='$item' $selected>$item</option>";
     }
 }
+
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -69,10 +70,12 @@ function pilihan($daftar, $terpilih) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edit Data Lokomotif</title>
+    <link rel="stylesheet" href="styletambah.css?v=2">
 </head>
-<body>
+<body class= "form-page">
+    <img class="logo" src="images/logoperusahaan.png" alt="Logo SIARKA">
     <h1>Edit Data Lokomotif</h1>
-    <a href="alldata.php">Kembali</a>
+    <a href="alldata.php">⬅ Kembali</a>
     <form method="post" enctype="multipart/form-data">
         <label for="keterangan">Keterangan</label>
             <textarea name="keterangan" id="keterangan" rows="4" cols="40" maxlength="500"><?= htmlspecialchars ($data['keterangan'] ?? '')?></textarea>

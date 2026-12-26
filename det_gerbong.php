@@ -33,8 +33,10 @@ $kolom = [
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Detail Gerbong</title>
+    <link rel="stylesheet" href="styledet.css?v=2">
 </head>
-<body>
+<body class="detail-page">
+    <img class="logo" src="images/logoperusahaan.png" alt="Logo SIARKA">
     <H1>Detail Gerbong</H1>
     <!-- kalo mau kembali ke alldata.php -->
     <a href="alldata.php">⬅ Kembali</a>

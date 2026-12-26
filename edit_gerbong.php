@@ -89,10 +89,12 @@ function pilihan($daftar, $terpilih) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edit Data Gerbong</title>
+    <link rel="stylesheet" href="styletambah.css?v=2">
 </head>
-<body>
+<body class="form-page">
+    <img class="logo" src="images/logoperusahaan.png" alt="Logo SIARKA">
     <h1>Edit Data Gerbong</h1>
-    <a href="alldata.php">Kembali</a>
+    <a href="alldata.php">⬅ Kembali</a>
     <form method="post" enctype="multipart/form-data">
         <label for="keterangan">Keterangan</label>
         <textarea name="keterangan" id="keterangan" rows="4" cols="40" maxlength="50"><?= htmlspecialchars($data['keterangan'] ?? '', ENT_QUOTES, 'UTF-8') ?></textarea>
@@ -101,9 +103,12 @@ function pilihan($daftar, $terpilih) {
         <label for="depo_gerbong">Asal Depo</label>
         <select name="depo_gerbong" id="depo_gerbong" required>
             <?php pilihan([
-                "JAKG (Jakarta Gudang)", "SMC (Semarang Poncol)",
-                "SBI (Surabaya Pasarturi)", "KPT (Kertapati)",
-                "TNK (Tanjungkarang)"
+                "JAKG (Jakarta Gudang)", "BD (Bandung)", "CNP (Cirebon Prujakan)",
+                "SMC (Semarang Poncol)", "CP (Cilacap)", "RWL (Rewulu)",
+                "MN (Madiun)", "SDT (Sidotopo)", "JR (Jember)",
+                "MDN (Medan)", "PD (Padang)", "KPT (Kertapati)",
+                "TMB (Tanjung Enim Baru)", "THN (Tarahan)",
+                "SBI (Surabaya Pasarturi)", "TNK (Tanjungkarang)"
             ], $data['depo_gerbong']); ?>
         </select>
         <br>

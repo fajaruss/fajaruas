@@ -1,0 +1,16 @@
+/* otomatisssssss biar ga 1 1 stylingnyaaa */
+body.form-page { margin: 0; padding: 32px 16px; background: #eef1f6; font-family: Arial, sans-serif; }
+.form-page h1, .form-page > a, .form-page form { display: block; max-width: 520px; margin-left: auto; margin-right: auto; }
+.form-page h1 { text-align: center; }
+.form-page form { background: white; padding: 24px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.form-page label { display: block; font-weight: bold; margin-bottom: 4px; }
+.form-page input, .form-page select, .form-page textarea {
+    display: block; box-sizing: border-box; width: 100%;
+    padding: 9px; margin-bottom: 12px;
+    border: 1px solid #bbc3d1; border-radius: 4px; font-family: inherit;
+}
+
+.tengah {text-align: center;}
+.form-page .logo { display: block; width: 120px; max-width: 30vw; height: auto; margin: 0 auto 16px; }
+.form-page br { display: none; }
+.form-page button { width: 100%; padding: 11px; background: #1f3a68; color: white; border: 0; border-radius: 4px; cursor: pointer; }

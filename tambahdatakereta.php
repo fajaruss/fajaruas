@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tambah Data Kereta</title>
+    <link rel="stylesheet" href="styletambah.css?v=2">
 </head>
-<body>
+<body class="form-page">
     <!-- FORMNYAAA -->
-     <h1> Tambah Data Kereta </h1>
+    <h1 class="tengah"><img class="logo" src="images/logoperusahaan.png"> Tambah Data Kereta </h1>
      <p></p>
      <form action="proses_kereta.php" method="post" enctype="multipart/form-data">
         <label for="id_kereta">Nomor Kereta</label>
@@ -28,13 +29,16 @@
             <option value="CN (Cirebon)">CN (Cirebon)</option>
             <option value="SMC (Semarang Poncol)">SMC (Semarang Poncol)</option>
             <option value="PWT (Purwokerto)">PWT (Purwokerto)</option>
+            <option value="KTA (Kutoarjo)">KTA (Kutoarjo)</option>
             <option value="YK (Yogyakarta)">YK (Yogyakarta)</option>
             <option value="SLO (Solo Balapan)">SLO (Solo Balapan)</option>
             <option value="MN (Madiun)">MN (Madiun)</option>
             <option value="BL (Blitar)">BL (Blitar)</option>
+            <option value="SDT (Sidotopo)">SDT (Sidotopo)</option>
             <option value="SBI (Surabaya Pasarturi)">SBI (Surabaya Pasarturi)</option>
             <option value="ML (Malang)">ML (Malang)</option>
             <option value="JR (Jember)">JR (Jember)</option>
+            <option value="KTG (Ketapang)">KTG (Ketapang)</option>
             <option value="MDN (Medan)">MDN (Medan)</option>
             <option value="PD (Padang)">PD (Padang)</option>
             <option value="KPT (Kertapati)">KPT (Kertapati)</option>

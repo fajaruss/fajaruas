@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tambah Data Lokomotif</title>
+    <link rel="stylesheet" href="styletambah.css?v=2">
 </head>
-<body>
+<body class="form-page">
     <!-- FORMNYAAA -->
-     <h1> Tambah Data Lokomotif </h1>
+     <h1 class="tengah"><img class="logo" src="images/logoperusahaan.png"> Tambah Data Lokomotif </h1>
      <p></p>
      <form action="proses_loko.php" method="post" enctype="multipart/form-data">
         <label for="id_loko">Nomor Lokomotif</label>

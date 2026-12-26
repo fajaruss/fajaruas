@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Dec 25, 2026 at 09:20 AM
+-- Generation Time: Dec 26, 2026 at 03:30 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -44,7 +44,8 @@ CREATE TABLE `gerbong` (
 --
 
 INSERT INTO `gerbong` (`id_gerbong`, `depo_gerbong`, `jenis`, `muatan`, `th_dinas`, `perawatan`, `status`, `keterangan`, `gambar`) VALUES
-('GD 0 96 58', 'JAKG (Jakarta Gudang)', 'Gerbong Tertutup', 12, '1996', '2027-01-22', 'Aktif', 'FDSVSVDSSDV', NULL);
+('GB 0 25 02', 'KPT (Kertapati)', 'Gerbong Terbuka', 20, '2025', '2026-12-15', 'Aktif', 'GERBONG BARANG ANJAS KELAS', NULL),
+('GD 0 92 58', 'SDT (Sidotopo)', 'Gerbong Datar', 20, '1992', '2026-12-27', 'Perawatan Pasca Kecelakaan', 'Gerbong Datar dengan permasalahan di bagian blok rem', '6b2fae60c7dda.jpg');
 
 -- --------------------------------------------------------
 
@@ -70,9 +71,7 @@ CREATE TABLE `kereta` (
 --
 
 INSERT INTO `kereta` (`id_kereta`, `depo_kereta`, `penggerak`, `jenis`, `th_dinas`, `kapasitas`, `perawatan`, `status`, `keterangan`, `gambar`) VALUES
-('K1 0 09 01', 'CN (Cirebon)', 'Tidak Berpenggerak', 'Eksekutif Mild Steel', '2009', 100, '2026-12-28', 'Aktif', 'VNDSBVIJDSNVIJDNVJDSVNSVNDSJVNDSIJVN DS', NULL),
 ('K1 0 16 01', 'SLO (Solo Balapan)', 'Tidak Berpenggerak', 'Eksekutif Mild Steel', '2016', 50, '2026-12-31', 'Aktif', '', NULL),
-('K1 0 18 01', 'JAKK ', 'Tidak Berpenggerak', 'Eksekutif Stainless ', '2018', 50, '2027-01-20', 'Aktif', 'fvsdvdvdfvdvfdxv', NULL),
 ('K1 0 26 01', 'CPN (Cipinang)', 'Tidak Berpenggerak', 'Eksekutif Stainless Steel New Generation', '2026', 50, '2026-07-23', 'Aktif', 'K1 NG PERTAMA PADA TAHUN 2O26', '6b2e1cd13a36b.jpg'),
 ('K3 0 25 22', 'BD (Bandung)', 'Tidak Berpenggerak', 'Ekonomi Stainless Steel New Generation', '2025', 72, '2026-12-31', 'Aktif', '', NULL);
 
@@ -98,7 +97,7 @@ CREATE TABLE `lokomotif` (
 --
 
 INSERT INTO `lokomotif` (`id_loko`, `depo_loko`, `penggerak`, `th_dinas`, `perawatan`, `status`, `gambar`, `keterangan`) VALUES
-('CC 205 25 12', 'KPT (Kertapati)', 'Diesel Electric', '2025', '2026-12-22', 'Aktif', NULL, 'CC 205 ANGKATAN 2025');
+('CC 205 25 12', 'THN (Tarahan)', 'Diesel Electric', '2025', '2026-12-22', 'Aktif', '6b2f79a8b736e.jpg', 'CC 205 ANGKATAN 2027');
 
 --
 -- Indexes for dumped tables

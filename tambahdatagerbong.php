@@ -4,26 +4,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tambah Data Gerbong</title>
+    <link rel="stylesheet" href="styletambah.css?v=2">
 </head>
-<body>
+<body class="form-page">
     <!-- FORMNYAAA -->
-    <h1>Tambah Data Gerbong</h1>
+    <h1 class="tengah"><img class="logo" src="images/logoperusahaan.png"> Tambah Data Gerbong</h1>
     <form action="proses_gerbong.php" method="post" enctype="multipart/form-data">
         <label for="id_gerbong">Nomor Gerbong</label>
         <input type="text" name="id_gerbong" id="id_gerbong" maxlength="25" required>
         <br>
 
          <label for="keterangan">Keterangan</label>
-            <textarea name="keterangan" id="keterangan" rows="4" cols="40" maxlength="50"></textarea>
+            <textarea name="keterangan" id="keterangan" rows="4" cols="40" maxlength="500"></textarea>
         <br>
 
         <label for="depo_gerbong">Asal Depo</label>
         <select name="depo_gerbong" id="depo_gerbong" required>
             <option value="">Pilih Depo Induk</option>
             <option value="JAKG (Jakarta Gudang)">JAKG (Jakarta Gudang)</option>
+            <option value="BD (Bandung)">BD (Bandung)</option>
+            <option value="CNP (Cirebon Prujakan)">CNP (Cirebon Prujakan)</option>
             <option value="SMC (Semarang Poncol)">SMC (Semarang Poncol)</option>
-            <option value="SBI (Surabaya Pasarturi)">SBI (Surabaya Pasarturi)</option>
+            <option value="CP (Cilacap)">CP (Cilacap)</option>
+            <option value="RWL (Rewulu)">RWL (Rewulu)</option>
+            <option value="MN (Madiun)">MN (Madiun)</option>
+            <option value="SDT (Sidotopo)">SDT (Sidotopo)</option>
+            <option value="JR (Jember)">JR (Jember)</option>
+            <option value="MDN (Medan)">MDN (Medan)</option>
+            <option value="PD (Padang)">PD (Padang)</option>
             <option value="KPT (Kertapati)">KPT (Kertapati)</option>
+            <option value="TMB (Tanjung Enim Baru)">TMB (Tanjung Enim Baru)</option>
+            <option value="THN (Tarahan)">THN (Tarahan)</option>
+            <option value="SBI (Surabaya Pasarturi)">SBI (Surabaya Pasarturi)</option>
             <option value="TNK (Tanjungkarang)">TNK (Tanjungkarang)</option>
         </select>
         <br>

@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome!</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="home">
+    <header class="hero" id="beranda">
+      <!-- video background -->
+      <video class="hero-video" autoplay muted loop playsinline>
+        <source src="videos/companyprof.mp4" type="video/mp4" />
+      </video>
+
+      <nav class="nav-home">
+        <a href="#beranda" class="logo"
+          ><img class="logo-img" src="images/logoperusahaan.png" />SIARKA</a
+        >
+        <div class="menu">
+          <a href="#beranda" class="aktif">Beranda</a>
+          <a href="#tentang">Tentang</a>
+          <a href="#lokomotif">Lokomotif</a>
+          <a href="#kereta">Kereta</a>
+          <a href="#gerbong">Gerbong</a>
+          <a href="#depo">Depo</a>
+          <a href="#nomor">Nomor Sarana</a>
+        </div>
+      </nav>
+
+      <div class="hero-isi">
+        <span class="hero-kecil">SIARKA</span>
+        <p>Sitem Informasi Sarana Perkeretaapian</p>
+        <h1>Website Pendataan Lokomotif, Kereta, dan Gerbong</h1>
+        <p>Website untuk menyimpan pendataan Lokomotif, Kereta, dan Gerbong</p>
+        <a href="alldata.php" class="btn-putih">Masuk Ke Sistem ➜</a>
+      </div>
+    </header>
+
+    <main class="konten">
+      <h2 id="tentang">Tentang Web Ini</h2>
+      <p>
+        Platform berbasis web ini berfungsi sebagai pusat data untuk mencatat
+        inventaris lokomotif, kereta, dan gerbong beserta riwayat kondisinya.
+        Dibuatnya sistem ini bertujuan untuk meningkatkan efisiensi kerja
+        teknisi dalam memantau status dan jadwal perawatan, meminimalkan
+        keterlambatan servis, serta mendukung pengambilan keputusan terkait
+        kelayakan jalan armada
+      </p>
+
+      <h2 id="lokomotif">Lokomotif</h2>
+      <p>
+        Lokomotif adalah kendaraan bermesin yang menjadi tenaga penggerak utama
+        untuk menarik atau mendorong rangkaian kereta maupun gerbong di atas
+        rel. Berdasarkan sistem penggeraknya, lokomotif diesel terbagi menjadi
+        dua jenis utama: diesel elektrik, yang memanfaatkan mesin diesel untuk
+        memutar generator penghasil listrik guna menggerakkan motor traksi pada
+        roda; serta diesel hidraulik, yang menyalurkan tenaga dari mesin diesel
+        langsung ke roda melalui sistem transmisi hidraulik.
+      </p>
+
+      <h2 id="kereta">Kereta</h2>
+      <p>
+        Kereta adalah sarana perkeretaapian tanpa penggerak sendiri yang
+        dirancang khusus untuk mengangkut penumpang dengan mengutamakan
+        kenyamanan dan keselamatan. Dalam operasionalnya, kereta ditarik oleh
+        lokomotif dan diklasifikasikan ke dalam tiga kelas layanan utama: K1
+        (Eksekutif), K2 (Bisnis), dan K3 (Ekonomi).
+      </p>
+
+      <h2 id="gerbong">Gerbong</h2>
+      <p>
+        Gerbong adalah sarana perkeretaapian tanpa penggerak sendiri yang
+        dirancang khusus untuk mengangkut barang atau komoditas dalam satu
+        rangkaian kereta api. Setiap unit diklasifikasikan berdasarkan jenis dan
+        bentuk muatannya, seperti GD (Gerbong Datar) untuk peti kemas, GB
+        (Gerbong Barang/Tertutup) untuk muatan terlindung, GT (Gerbong Terbuka)
+        untuk batu bara atau pasir, serta GK (Gerbong Ketel) untuk cairan
+        seperti bahan bakar minyak.
+      </p>
+
+      <h2 id="depo">Depo Induk</h2>
+      <p>
+        <strong>Depo Induk</strong> adalah fasilitas perawatan, pemeriksaan
+        berkala, dan pusat pengelolaan teknis (<em>home base</em>) tempat suatu
+        lokomotif, kereta, atau gerbong bernaung. Setiap sarana diberi kode depo
+        induk sebagai penanda lokasi penanggung jawab perawatan rutin agar
+        kondisinya selalu laik jalan dan siap operasi.
+      </p>
+
+      <h3 id="depo">Jenis dan Daftar Depo Induk di Indonesia</h3>
+      <ul>
+        <li>
+          <strong>Depo Lokomotif</strong> — Fasilitas perawatan rutin, perbaikan
+          ringan, serta pemeriksaan mesin penggerak lokomotif sebelum dan
+          sesudah berdinas.
+          <ul>
+            <!-- Pulau Jawa -->
+            <li><strong>CPN</strong> – Cipinang (Daop 1 Jakarta)</li>
+            <li><strong>BD</strong> – Bandung (Daop 2 Bandung)</li>
+            <li><strong>CN</strong> – Cirebon (Daop 3 Cirebon)</li>
+            <li><strong>SMC</strong> – Semarang Poncol (Daop 4 Semarang)</li>
+            <li><strong>PWT</strong> – Purwokerto (Daop 5 Purwokerto)</li>
+            <li><strong>YK</strong> – Yogyakarta (Daop 6 Yogyakarta)</li>
+            <li><strong>MN</strong> – Madiun (Daop 7 Madiun)</li>
+            <li><strong>SDT</strong> – Sidotopo (Daop 8 Surabaya)</li>
+            <li><strong>JR</strong> – Jember (Daop 9 Jember)</li>
+            <!-- Pulau Sumatra -->
+            <li><strong>MDN</strong> – Medan (Divre I Sumatera Utara)</li>
+            <li><strong>PD</strong> – Padang (Divre II Sumatera Barat)</li>
+            <li><strong>KPT</strong> – Kertapati (Divre III Palembang)</li>
+            <li>
+              <strong>TNK</strong> – Tanjungkarang (Divre IV Tanjungkarang)
+            </li>
+          </ul>
+        </li>
+
+        <li>
+          <strong>Depo Kereta</strong> — Fasilitas pemeliharaan, pencucian, dan
+          inspeksi kelistrikan, pendingin ruangan (AC), pengereman, serta
+          interior kereta penumpang.
+          <ul>
+            <!-- Pulau Jawa -->
+            <li><strong>JAKK</strong> – Jakarta Kota (Daop 1 Jakarta)</li>
+            <li><strong>CPN</strong> – Cipinang (Daop 1 Jakarta)</li>
+            <li><strong>BD</strong> – Bandung (Daop 2 Bandung)</li>
+            <li><strong>CN</strong> – Cirebon (Daop 3 Cirebon)</li>
+            <li><strong>SMC</strong> – Semarang Poncol (Daop 4 Semarang)</li>
+            <li><strong>PWT</strong> – Purwokerto (Daop 5 Purwokerto)</li>
+            <li><strong>KTA</strong> – Kutoarjo (Daop 5 Purwokerto)</li>
+            <li><strong>YK</strong> – Yogyakarta (Daop 6 Yogyakarta)</li>
+            <li><strong>SLO</strong> – Solo Balapan (Daop 6 Yogyakarta)</li>
+            <li><strong>MN</strong> – Madiun (Daop 7 Madiun)</li>
+            <li><strong>BL</strong> – Blitar (Daop 7 Madiun)</li>
+            <li><strong>SDT</strong> – Sidotopo (Daop 8 Surabaya)</li>
+            <li><strong>SBI</strong> – Surabaya Pasarturi (Daop 8 Surabaya)</li>
+            <li><strong>ML</strong> – Malang (Daop 8 Surabaya)</li>
+            <li><strong>JR</strong> – Jember (Daop 9 Jember)</li>
+            <li><strong>KTG</strong> – Ketapang (Daop 9 Jember)</li>
+            <!-- Pulau Sumatra -->
+            <li><strong>MDN</strong> – Medan (Divre I Sumatera Utara)</li>
+            <li><strong>PD</strong> – Padang (Divre II Sumatera Barat)</li>
+            <li><strong>KPT</strong> – Kertapati (Divre III Palembang)</li>
+            <li>
+              <strong>TNK</strong> – Tanjungkarang (Divre IV Tanjungkarang)
+            </li>
+          </ul>
+        </li>
+
+        <li>
+          <strong>Depo Gerbong</strong> — Fasilitas pemeriksaan rangka, sistem
+          pengereman, roda, dan kelaikan struktur gerbong barang maupun tangki
+          komoditas.
+          <ul>
+            <!-- Pulau Jawa -->
+            <li><strong>JAKG</strong> – Jakarta Gudang (Daop 1 Jakarta)</li>
+            <li><strong>BD</strong> – Bandung (Daop 2 Bandung)</li>
+            <li><strong>CNP</strong> – Cirebon Prujakan (Daop 3 Cirebon)</li>
+            <li><strong>SMC</strong> – Semarang Poncol (Daop 4 Semarang)</li>
+            <li><strong>CP</strong> – Cilacap (Daop 5 Purwokerto)</li>
+            <li><strong>RWL</strong> – Rewulu (Daop 6 Yogyakarta)</li>
+            <li><strong>MN</strong> – Madiun (Daop 7 Madiun)</li>
+            <li><strong>SDT</strong> – Sidotopo (Daop 8 Surabaya)</li>
+            <li><strong>JR</strong> – Jember (Daop 9 Jember)</li>
+            <!-- Pulau Sumatra -->
+            <li><strong>MDN</strong> – Medan (Divre I Sumatera Utara)</li>
+            <li><strong>PD</strong> – Padang (Divre II Sumatera Barat)</li>
+            <li><strong>KPT</strong> – Kertapati (Divre III Palembang)</li>
+            <li>
+              <strong>TMB</strong> – Tanjung Enim Baru (Divre III Palembang)
+            </li>
+            <li><strong>THN</strong> – Tarahan (Divre IV Tanjungkarang)</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h2 id="nomor">Cara Membaca Nomor Sarana</h2>
+      <p>
+        Setiap sarana perkeretaapian di Indonesia memiliki identitas nomor seri
+        unik sebagai acuan pencatatan inventaris, pelacakan riwayat, dan
+        penjadwalan perawatan teknis. Dengan memahami struktur penomorannya,
+        teknisi dapat langsung mengenali jenis, spesifikasi, hingga usia operasi
+        unit hanya dari kode yang tertera pada badan sarana.
+      </p>
+
+      <ul>
+        <li>
+          <strong>Lokomotif — <code>CC 201 77 01</code></strong
+          ><br />
+          Kode <strong>CC</strong> menunjukkan konfigurasi dua
+          <em>bogie</em> dengan masing-masing tiga gandar penggerak;
+          <strong>201</strong> adalah kode seri lokomotif (angka
+          <em>2</em> menandakan diesel elektrik dan <em>01</em> nomor serinya);
+          <strong>77</strong> adalah dua digit terakhir tahun mulai dinas
+          (1977); dan <strong>01</strong> merupakan nomor urut unit dalam seri
+          serta tahun tersebut.
+        </li>
+        <li>
+          <strong>Kereta — <code>K1 0 18 01</code></strong
+          ><br />
+          Kode <strong>K1</strong> menandakan kereta penumpang kelas Eksekutif
+          (berlaku pula untuk <em>K2</em> Bisnis dan <em>K3</em> Ekonomi);
+          <strong>0</strong> berarti sarana tidak memiliki penggerak mandiri
+          (ditarik lokomotif); <strong>18</strong> adalah tahun mulai dinas
+          (2018); dan <strong>01</strong> merupakan nomor urut unit.
+        </li>
+        <li>
+          <strong>Gerbong — <code>GD 42 15 01</code></strong
+          ><br />
+          Kode <strong>GD</strong> menyatakan jenis Gerbong Datar (berlaku pula
+          untuk <em>GB</em>, <em>GT</em>, dan <em>GK</em>);
+          <strong>42</strong> menunjukkan daya angkut maksimum (42 ton);
+          <strong>15</strong> adalah tahun mulai dinas (2015); dan
+          <strong>01</strong> merupakan nomor urut unit.
+        </li>
+      </ul>
+
+      <p>
+        <em>Catatan:</em> Pada badan sarana, rangkaian nomor tersebut umumnya
+        diikuti singkatan <strong>depo induk</strong> di bagian belakang—seperti
+        <code>CPN</code>, <code>BD</code>, atau <code>SDT</code>—sebagai penanda
+        lokasi penanggung jawab perawatan rutinnya.
+      </p>
+    </main>
+    <footer class="footer-home">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="#beranda">SIARKA</a>
+            <p>Sistem Informasi Sarana Perkeretaapian</p>
+          </div>
+          <nav class="footer-links" aria-label="Navigasi footer">
+            <a href="#beranda">Beranda</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#depo">Daftar Depo</a>
+            <a href="alldata.php">Masuk ke Sistem</a>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <span>Data armada tersusun, perawatan terpantau.</span>
+          <span>&copy; SIARKA</span>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const navLinks = document.querySelectorAll(".nav-home .menu a");
+      function syncActiveNav() {
+        const currentHash = window.location.hash || "#beranda";
+        navLinks.forEach((link) => {
+          link.classList.toggle(
+            "aktif",
+            link.getAttribute("href") === currentHash,
+          );
+        });
+      }
+      window.addEventListener("hashchange", syncActiveNav);
+      syncActiveNav();
+    </script>
+  </body>
+</html>
